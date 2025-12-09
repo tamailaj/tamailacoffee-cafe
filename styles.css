@@ -1,0 +1,350 @@
+/* ===========================
+   Coffee Cafe - Site Styles
+   =========================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, Arial, sans-serif;
+  background-color: #f3ebe2;    /* light beige */
+  color: #2b1a12;               /* dark brown text */
+}
+
+/* Generic container to center content */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===========================
+   Top Bar / Navigation
+   =========================== */
+
+.top-bar {
+  background-color: #3b2f2f;    /* very dark brown */
+  color: #f7f2e8;
+}
+
+.top-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+}
+
+nav a {
+  color: #f7f2e8;
+  text-decoration: none;
+  padding: 4px 2px;
+  transition: color 0.3s ease, border-bottom-color 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a:focus {
+  color: #f7f2e8;
+  border-bottom-color: #e1c694;   /* soft gold underline */
+}
+
+/* ===========================
+   Hero / Home Banner
+   =========================== */
+
+.hero {
+  position: relative;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.hero-bg {
+  background-image:
+    linear-gradient(120deg, rgba(0,0,0,0.6), rgba(0,0,0,0.1)),
+    url("coffee-hero.jpg");      /* <-- put your coffee mug image in this file name */
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+}
+
+.hero-inner {
+  padding: 80px 20px 90px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  max-width: 460px;             /* keep text narrow like the sample */
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin: 0 0 16px 0;
+}
+
+.hero p {
+  margin: 0 0 22px 0;
+  font-size: 1.1rem;
+}
+
+/* Button styles (Order Now, Place Order, etc.) */
+.btn-primary {
+  display: inline-block;
+  padding: 10px 26px;
+  background-color: #3b6b4b;    /* forest green */
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 25px;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2a4d37;
+  transform: translateY(-1px);
+}
+
+/* ===========================
+   Main Content
+   =========================== */
+
+main {
+  padding: 20px 0 40px 0;
+}
+
+main h2 {
+  color: #5c4033;
+  margin-top: 0;
+}
+
+main p {
+  line-height: 1.6;
+}
+
+/* Simple card section for sub-pages */
+.section-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+}
+
+/* ===========================
+   Tables (Menu & Order)
+   =========================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 25px 0;
+}
+
+th, td {
+  border: 1px solid #d3c2af;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th {
+  background-color: #f3ebe2;
+  color: #4a3425;
+}
+
+/* For order page item controls */
+.order-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-input {
+  width: 60px;
+  padding: 4px;
+}
+
+.item-select {
+  width: 18px;
+  height: 18px;
+}
+
+/* ===========================
+   Forms (Feedback & Order info)
+   =========================== */
+
+form p {
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 7px 8px;
+  border-radius: 4px;
+  border: 1px solid #c5b29a;
+  font-family: inherit;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+/* ===========================
+   Footer
+   =========================== */
+
+footer {
+  border-top: 1px solid #d3c2af;
+  padding: 10px 0 18px 0;
+  font-size: 0.85rem;
+  color: #5a4b3a;
+}
+
+.footer-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+/* ===========================
+           Menu page 
+   =========================== */
+
+.menu-page {
+  background-color: #f3ebe2;   /* same beige as site */
+  padding: 30px 0;
+}
+
+.menu-panel {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.menu-title {
+  font-size: 2.1rem;
+  color: #5c4033;
+  margin-bottom: 5px;
+}
+
+.menu-subtitle {
+  color: #7a6550;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 25px;
+}
+
+.menu-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.menu-column {
+  flex: 1 1 300px;
+}
+
+.menu-column h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #3b2f2f;
+}
+
+/* Individual menu item */
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2d7c9;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-name {
+  font-weight: 600;
+}
+
+.item-price {
+  font-weight: bold;
+  color: #3b6b4b;
+}
+
+/* Add-to-cart controls */
+.menu-item-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  align-items: center;
+}
+
+.qty-input {
+  width: 60px;
+  padding: 5px;
+}
+
+.item-select {
+  accent-color: #3b6b4b;
+}
+
+/* Menu note text */
+.menu-note {
+  font-size: 0.85rem;
+  color: #6f5e4d;
+  margin-top: 25px;
+}
+
+/* ===========================
+   Responsive tweaks
+   =========================== */
+
+@media (max-width: 700px) {
+  .top-bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero-inner {
+    padding: 60px 20px 70px 20px;
+    max-width: 100%;
+  }
+}

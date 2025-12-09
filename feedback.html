@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Cafe | Feedback</title>
+  <meta name="description" content="Share feedback with Coffee Cafe about your visit, drinks, or website.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="brand">Coffee Cafe</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="section-card">
+        <h2>Feedback Form</h2>
+        <p>
+          We’d love to hear your thoughts about Coffee Cafe.  Please share any
+          comments or suggestions below.
+        </p>
+
+        <!-- When you set up a real form processor, update the action URL -->
+        <form action="https://www.formbuddy.com/cgi-bin/formbuddy.pl" method="post">
+          <p>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
+
+          <p>
+            <label for="visit">How was your last visit?</label><br>
+            <select id="visit" name="visit">
+              <option value="excellent">Excellent</option>
+              <option value="good">Good</option>
+              <option value="average">Average</option>
+              <option value="poor">Poor</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments"></textarea>
+          </p>
+
+          <p>
+            <input class="btn-primary" type="submit" value="Send Feedback">
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-line">
+      <span>&copy; 2025 Coffee Cafe</span>
+      <span>1234 Bucktown Ave, Chicago, IL</span>
+      <span>Open 7 AM – 6 PM</span>
+    </div>
+  </footer>
+
+</body>
+</html>
+

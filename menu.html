@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Cafe | Menu</title>
+  <meta name="description" content="Coffee Cafe menu of handcrafted drinks and snacks with easy add-to-cart options.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Same top bar as other pages -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="brand">Coffee Cafe</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="menu-page">
+    <div class="container">
+      <!-- You can wrap this in a form if you want to post it somewhere -->
+      <form action="https://www.formbuddy.com/cgi-bin/formbuddy.pl" method="post">
+        <section class="menu-panel">
+
+          <!-- Optional photos – only if you have image files.
+               You can delete these <img> tags if you don't have images yet. -->
+          <!--
+          <img src="menu-top.jpg" alt="Pouring coffee" class="menu-photo menu-photo-top">
+          <img src="menu-bottom.jpg" alt="Latte art" class="menu-photo menu-photo-bottom">
+          -->
+
+          <h2 class="menu-title">Menu</h2>
+          <div class="menu-subtitle">Drinks &amp; Snacks</div>
+
+          <div class="menu-columns">
+            <!-- Drinks column -->
+            <div class="menu-column">
+              <h3>Drinks</h3>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Espresso</span>
+                  <span class="item-price">$12.99</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="espresso_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="espresso_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Cappuccino</span>
+                  <span class="item-price">$23.55</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="cappuccino_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="cappuccino_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Mochaccino</span>
+                  <span class="item-price">$22</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="mochaccino_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="mochaccino_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Americano</span>
+                  <span class="item-price">$15</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="americano_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="americano_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Coffee Milk</span>
+                  <span class="item-price">$15</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="coffee_milk_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="coffee_milk_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Iced Tea</span>
+                  <span class="item-price">$20</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="iced_tea_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="iced_tea_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Lemon Tea</span>
+                  <span class="item-price">$15</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="lemon_tea_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="lemon_tea_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Milk Tea</span>
+                  <span class="item-price">$22</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="milk_tea_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="milk_tea_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Snacks column -->
+            <div class="menu-column">
+              <h3>Snacks</h3>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">French Fries</span>
+                  <span class="item-price">$12.99</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="fries_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="fries_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Mix Platter</span>
+                  <span class="item-price">$23.55</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="platter_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="platter_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Crispy Mushroom</span>
+                  <span class="item-price">$22</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="mushroom_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="mushroom_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Seafood Mix</span>
+                  <span class="item-price">$15</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="seafood_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="seafood_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Spicy Wings</span>
+                  <span class="item-price">$17</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="wings_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="wings_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-text">
+                  <span class="item-name">Fried Chicken</span>
+                  <span class="item-price">$20</span>
+                </div>
+                <div class="menu-item-controls">
+                  <label>Qty:</label>
+                  <input class="qty-input" type="number" name="chicken_qty" min="0" value="0">
+                  <label>
+                    <input class="item-select" type="checkbox" name="chicken_add" value="yes">
+                    Add
+                  </label>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <p class="menu-note">
+            Check “Add” and choose a quantity for each item you want. Then click
+            the button below to send your order details.
+          </p>
+
+          <p>
+            <button class="btn-primary" type="submit">Add Selected Items</button>
+          </p>
+
+        </section>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-line">
+      <span>&copy; 2025 Coffee Cafe</span>
+      <span>1234 Bucktown Ave, Chicago, IL</span>
+      <span>Open 7 AM – 6 PM</span>
+    </div>
+  </footer>
+
+</body>
+</html>
